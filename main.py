@@ -8,7 +8,7 @@ import os
 from pathlib import Path
 
 ENTRY_TEXT = (
-    "Typing... gone. Cool. I'm already two drafts deep on my apology for cropping him out of the group photo."
+    "Typing... gone. I've already apologized in my head for cropping him out of the group photo."
 )
 
 # Gate constraints: 1-140 chars, single line, printable ASCII only.

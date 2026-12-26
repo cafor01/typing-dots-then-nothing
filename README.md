@@ -6,7 +6,7 @@
 
 ## Entry
 
-Typing... gone. Cool. I'm already two drafts deep on my apology for cropping him out of the group photo.
+Typing... gone. I've already apologized in my head for cropping him out of the group photo.
 
 ## How to run
 
@@ -23,9 +23,8 @@ OUTPUT_DIR=val_a python3 entry/main.py
 
 ## Design note
 
-The entry is one 104-character line in three beats: the typing dots vanish
-("Typing... gone."), a flat two-word reaction ("Cool."), then the involuntary
-rehearsal ("two drafts deep") that introduces the one personal detail — cropping
-him out of the group photo. The setup, reaction, and detail each get their own
-clause, so the crop reads as a separate confession rather than being swallowed
-by the apology. No title, no quotes, no explanation: just a person typing.
+The entry is one 91-character line. The typing indicator is only the trigger;
+the joke lives in the gap between "gone" and the narrator's over-eager guilt.
+The one personal detail — cropping him out of the group photo — is small,
+specific, and already confessed, so the punchline lands without needing a
+second joke. No title, no quotes, no explanation: just a person typing.
